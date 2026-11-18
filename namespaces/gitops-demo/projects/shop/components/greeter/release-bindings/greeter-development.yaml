@@ -1,0 +1,11 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: ReleaseBinding
+metadata:
+  name: greeter-development
+  namespace: gitops-demo
+spec:
+  environment: development
+  owner:
+    componentName: greeter
+    projectName: shop
+  releaseName: greeter-20261118-1

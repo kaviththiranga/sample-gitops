@@ -1,0 +1,12 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: ProjectReleaseBinding
+metadata:
+  name: shop-staging
+  namespace: gitops-demo
+  labels:
+    openchoreo.dev/project: shop
+    openchoreo.dev/environment: staging
+spec:
+  owner:
+    projectName: shop
+  environment: staging

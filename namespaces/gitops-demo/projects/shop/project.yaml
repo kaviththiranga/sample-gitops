@@ -1,0 +1,15 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: Project
+metadata:
+  name: shop
+  namespace: gitops-demo
+  annotations:
+    openchoreo.dev/display-name: Shop
+  labels:
+    openchoreo.dev/name: shop
+spec:
+  deploymentPipelineRef:
+    name: standard
+  type:
+    kind: ClusterProjectType
+    name: default

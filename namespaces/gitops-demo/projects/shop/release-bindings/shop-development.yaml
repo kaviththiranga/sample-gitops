@@ -1,0 +1,12 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: ProjectReleaseBinding
+metadata:
+  name: shop-development
+  namespace: gitops-demo
+  labels:
+    openchoreo.dev/project: shop
+    openchoreo.dev/environment: development
+spec:
+  owner:
+    projectName: shop
+  environment: development

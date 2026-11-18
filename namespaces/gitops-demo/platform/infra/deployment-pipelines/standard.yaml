@@ -1,0 +1,15 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: DeploymentPipeline
+metadata:
+  name: standard
+  namespace: gitops-demo
+  annotations:
+    openchoreo.dev/display-name: Standard Pipeline
+  labels:
+    openchoreo.dev/name: standard
+spec:
+  promotionPaths:
+    - sourceEnvironmentRef:
+        name: development
+      targetEnvironmentRefs:
+        - name: staging
